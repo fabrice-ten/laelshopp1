@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Laël Shopp - Le bonheur à petit prix</title>
+  <link rel="stylesheet" href="styles.css">
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #f9f9f9;
+      color: #333;
+    }
+
+    header {
+      background: #0c5d91;
+      color: white;
+      padding: 15px 30px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    header h1 {
+      margin: 0;
+      font-size: 1.5rem;
+    }
+
+    nav a {
+      color: white;
+      margin: 0 10px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    .banner {
+      background: url('shopp.jpg') center/cover no-repeat;
+      height: 500px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: white;
+      text-shadow: 1px 1px 4px rgba(0,0,0,0.7);
+      font-size: 2.5rem;
+      font-weight: bold;
+    }
+
+    .products {
+      padding: 40px 20px;
+      max-width: 1200px;
+      margin: auto;
+    }
+
+    .products h2 {
+      text-align: center;
+      margin-bottom: 20px;
+      font-size: 2rem;
+      color: #0c5d91;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 20px;
+    }
+
+    .card {
+      background: white;
+      border-radius: 10px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+      overflow: hidden;
+      text-align: center;
+      transition: transform 0.2s;
+    }
+
+    .card:hover {
+      transform: scale(1.03);
+    }
+
+    .card img {
+      width: 100%;
+      height: 250px;
+      object-fit: cover;
+    }
+
+    .card h3 {
+      margin: 10px 0;
+    }
+
+    .price {
+      font-weight: bold;
+      color: #e63946;
+      margin-bottom: 10px;
+    }
+
+    .whatsapp-btn {
+      display: inline-block;
+      background: #25d366;
+      color: white;
+      padding: 10px 15px;
+      border-radius: 5px;
+      text-decoration: none;
+      font-weight: bold;
+      margin-bottom: 15px;
+    }
+    .whatsapp-btn:hover {
+  background: #1ebe57;
+}
+
+    footer {
+      background: #0c5d91;
+      color: white;
+      text-align: center;
+      padding: 15px;
+      margin-top: 30px;
+    }
+
+    /* Responsive */
+    @media (max-width: 768px) {
+      header {
+        flex-direction: column;
+      }
+      nav {
+        margin-top: 10px;
+      }
+    }
+    /* Section À propos */
+.about-images {
+  display: flex;
+  justify-content: center; /* centre les images horizontalement */
+  gap: 30px; /* espace entre les images */
+  margin-top: 20px; /* espace entre texte et images */
+}
+
+.about-images img {
+  width: 500px;
+  height: 300px;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+
+
+  </style>
+</head>
+<body>
+  <!-- HEADER -->
+ <header>
+  <a href="#">
+    <img src="Capture-removebg-preview.png" alt="Logo Laël Shopp" class="logo">
+  </a>
+  <nav>
+    <a href="#">Accueil</a>
+    <a href="#boutique">Boutique</a>
+    <a href="#about">À propos</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+  <!-- BANNIÈRE -->
+  <section class="banner">
+    Bienvenue chez Laël Shopp - Le bonheur à petit prix !
+  </section>
+
+  <!-- BOUTIQUE -->
+  <section class="products" id="boutique">
+    <h2>Nos Produits</h2>
+    <div class="grid">
+      <!-- Produit 1 -->
+      <div class="card">
+        <img src="chaussures (4).jpeg" alt="Robe Rose">
+        <h3>Robe élégante</h3>
+        <p class="price">Quantité : 100 pièces <br>
+             Prix : 4500f HT(Hors taxe)</p>
+        <a class="whatsapp-btn" href="https://wa.me/237670322678?text=Bonjour%20je%20veux%20commander%20la%20robe%20rose">Commander</a>
+      </div>
+
+      <!-- Produit 2 -->
+      <div class="card">
+        <img src="ensemble.jpeg" alt="Robe Blanche">
+        <h3>Robe blanche</h3>
+        <p class="price">Quantité : 100 pièces <br>
+             Prix : 4500f HT(Hors taxe)</p>
+        <a class="whatsapp-btn" href="https://wa.me/237670322678?text=Bonjour%20je%20veux%20commander%20la%20robe%20blanche">Commander</a>
+      </div>
+
+      <!-- Produit 3 -->
+      <div class="card">
+        <img src="chaine.jpeg" alt="Collier Papillon">
+        <h3>Collier Papillon</h3>
+        <p class="price">Quantité : 100 pièces <br>
+             Prix : 4500f HT(Hors taxe)</p>
+        <a class="whatsapp-btn" href="https://wa.me/237670322678?text=Bonjour%20je%20veux%20commander%20le%20collier%20papillon">Commander</a>
+      </div>
+    </div>
+    <div class="grid">
+      <!-- Produit 1 -->
+      <div class="card">
+        <img src="robe.jpeg" alt="Robe Rose">
+        <h3>Robe élégante</h3>
+        <p class="price">Quantité : 100 pièces <br>
+             Prix : 4500f HT(Hors taxe)</p>
+        <a class="whatsapp-btn" href="https://wa.me/237670322678?text=Bonjour%20je%20veux%20commander%20la%20robe%20rose">Commander</a>
+      </div>
+
+      <!-- Produit 2 -->
+      <div class="card">
+        <img src="masque.jpeg" alt="Robe Blanche">
+        <h3> Masque de visage</h3>
+        <p class="price">Quantité : 100 pièces <br>
+             Prix : 4500f HT(Hors taxe)
+</p>
+        <a class="whatsapp-btn" href="https://wa.me/237670322678?text=Bonjour%20je%20veux%20commander%20la%20robe%20blanche">Commander</a>
+      </div>
+
+      <!-- Produit 3 -->
+      <div class="card">
+        <img src="chaussures (1).jpeg" alt="Collier Papillon">
+        <h3>Collier Papillon</h3>
+        <p class="price">Quantité : 50 pièces <br>
+             Prix : 45000f HT(Hors taxe)</p>
+        <a class="whatsapp-btn" href="https://wa.me/237670322678?text=Bonjour%20je%20veux%20commander%20le%20collier%20papillon">Commander</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- A PROPOS -->
+  <section id="about" class="products">
+    <h2>À propos</h2>
+      <div class="about-content">
+    <p>
+      LaelShopp, est une boutique en ligne qui importe ses produits haut de gamme de plusieurs pays tel que la Chine🇨🇳 et le Nigeria 🇳🇬.
+
+Nous utiliserons les abréviations suivantes: HT (hors taxe)= le client payera les frais de douane a l'arrivée de sa commande.
+
+TTC (toutes taxes comprises) = le client ne payera pas de frais de douanes.<br>
+
+De ce fait tout article venant de chine a une durée de transport allant de :<br>
+- 15 - 20 jours par avion ✈️<br>
+- 45 - 60 jours Par bateau<br>
+
+Concernant le Nigeria, la durée est de 3-7jours
+La livraison et l'expédition se fait aux frais du client.<br>Notre objectif est de rendre la mode accessible à tous tout en garantissant une expérience d’achat simple et sécurisée.  
+    Nous assurons des livraisons rapides et fiables dans tout le Cameroun et à l’international, afin que chacun puisse profiter de nos collections où qu’il se trouve.  
+    Chez Laël Shopp, votre satisfaction est notre priorité : qualité, style et service client sont au cœur de nos valeurs.
+
+NB: les articles postés sont en precommande et nous procédons à des groupages pour faciliter la gestion du transport
+    </p>
+    
+      
+    <div class="about-images">
+      <img src="transport-logistique-conteneurs-cargo-avion-cargo-rendu-illustration-3d_37416-487-1.jpg" alt="Image 1">
+      <img src="transport-maritime.jpg" alt="Image 2">
+    </div>
+  </div>
+</section>
+  </section>
+
+<!-- CONTACT -->
+<section id="contact" class="products" style="text-align: center;">
+  <h2>Contact</h2>
+  <p>📞 Téléphone : +237 670 32 26 78</p>
+  <p>💬 WhatsApp : 
+    <a class="whatsapp-btn" href="https://wa.me/237670322678">Discuter sur WhatsApp</a>
+  </p>
+  
+  <!-- Carte Google Maps -->
+  <div style="margin-top: 20px;">
+    <iframe 
+      src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3979.6910326285623!2d13.148609674011773!3d4.051056344360194!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x108bcf3d2a46d8b9%3A0x2f5c6df70ddc5f21!2sDouala%2C%20Cameroun!5e0!3m2!1sfr!2scm!4v1693233456789!5m2!1sfr!2scm" 
+      width="100%" 
+      height="300" 
+      style="border:0; border-radius:10px;" 
+      allowfullscreen="" 
+      loading="lazy">
+    </iframe>
+  </div>
+</section>
+
+
+
+  <!-- FOOTER -->
+  <footer>
+    &copy; 2025 Laël Shopp ❤️ - Le bonheur à petit prix
+  </footer>
+</body>
+</html>
